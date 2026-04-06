@@ -19,6 +19,12 @@
 			"bucket_name": "my-emdash-media","preview_bucket_name": "my-emdash-media",
 		},
 	],
+	"kv_namespaces": [
+		{
+			"binding": "SESSION",
+			"id": "2e8b4da0b48a4ab38fb1a136c5961900",
+		},
+	],
 	"observability": {
 		"enabled": true,
 	},
